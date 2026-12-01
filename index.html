@@ -170,6 +170,55 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
   .n1{left:2%;top:6px}.n2{right:2%;top:20px}.n3{left:4%;bottom:10px}.node{padding:8px 10px;font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Bright, welcoming community visual refresh */
+:root{color-scheme:light;--bg:#edf8ff;--line:rgba(83,139,194,.22);--text:#17385f;--muted:#5d7694;--soft:#315477;--violet:#7b6de8;--violet-glow:rgba(123,109,232,.22);--cyan:#38b9b2;--cyan-glow:rgba(56,185,178,.18);--amber:#ed9b4e;--amber-glow:rgba(237,155,78,.2);--rose:#ed83aa;--rose-glow:rgba(237,131,170,.2);--persona:#8977e8;--memory:#42bdb3;--autonomy:#f1a35e}
+body{background:linear-gradient(145deg,#f4fbff 0%,#e9f5ff 48%,#f8f2ff 100%);color:var(--text)}
+body::before{background:radial-gradient(ellipse 70% 45% at 75% -5%,rgba(107,178,255,.25),transparent 58%),radial-gradient(ellipse 50% 35% at 0% 55%,rgba(91,222,209,.16),transparent 58%),radial-gradient(ellipse 45% 35% at 100% 90%,rgba(199,165,255,.18),transparent 58%)}
+.topbar{border-color:rgba(83,139,194,.2)}
+.brand{color:#244a76;letter-spacing:.04em}.mark{color:#fff;border:0;background:linear-gradient(145deg,#6abce9,#7b8fea);box-shadow:0 6px 18px rgba(91,143,220,.25)}
+.nav a{color:#547493}.nav a:hover{color:#5c73d8}
+.hero{padding-top:52px}
+.eyebrow{color:#3a9eaa;letter-spacing:.12em}.eyebrow::before{background:#55c4c3}
+.gradient{background:linear-gradient(105deg,#477bd2 5%,#8d78e9 48%,#42b9b0 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{color:#526f8e}
+.btn{border-color:rgba(86,139,191,.25);background:rgba(255,255,255,.72);color:#31577e;box-shadow:0 5px 18px rgba(67,120,170,.06)}
+.btn.primary{background:linear-gradient(120deg,#7d79e9,#63c6d0);border-color:transparent;color:#fff}
+.hero-meta{color:#64809d}.hero-meta b{color:#355a7f}
+.map-panel{border:1px solid rgba(112,166,212,.25);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(222,242,255,.94));box-shadow:0 22px 55px rgba(71,126,176,.16)}
+.map-panel::before{background:radial-gradient(circle,rgba(112,169,255,.25),transparent 70%)}
+.map-label{color:#7191b1}
+.core{width:110px;height:110px;padding:7px;background:linear-gradient(145deg,#e1f7ff,#fff);border:2px solid #b4e3fa;box-shadow:0 8px 26px rgba(79,139,201,.18);color:#315a8c;animation:breath 5s ease-in-out infinite}
+.core svg{width:100%;height:100%;overflow:visible}
+.node{background:rgba(255,255,255,.92);color:#365b7f;border-color:rgba(97,154,202,.3);box-shadow:0 5px 15px rgba(71,125,175,.08)}
+.node-sub{color:#6b86a2}
+.promise,.together{border:1px solid rgba(110,164,209,.22);background:rgba(255,255,255,.78);box-shadow:0 12px 34px rgba(76,130,180,.08)}
+.promise-title,.together-kicker{color:#3d9fa8}
+.promise p,.together-lead,.together-card li{color:#5d7694}
+.together-card{border-color:rgba(108,163,207,.2);background:rgba(247,252,255,.92)}
+.together-card h3,.together-card li b{color:#31577d}
+.together-note{border-left-color:#8e82e8;background:rgba(142,130,232,.08)}
+.together-note p{color:#5d7694}.together-note code{color:#6b61bd}
+.section-head h2{color:#24496f}.section-head span,.section-note{color:#6884a0}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{border:1px solid rgba(104,160,205,.22);border-radius:22px;background:linear-gradient(155deg,rgba(255,255,255,.98),rgba(240,249,255,.98));box-shadow:0 12px 28px rgba(75,128,177,.08);padding:20px}
+.card h3{color:#23496f}.tagline{color:#3c6287}.card .desc{color:#617d98}
+.card-bottom{border-top-color:rgba(91,145,190,.16)}.tag{color:#5e7b98;border-color:rgba(91,145,190,.22)}
+.number{color:#7a96b0}
+.card-art{height:82px;display:flex;justify-content:center;align-items:center;margin:10px 0 2px}
+.card-art svg{height:82px;width:120px}
+.footer{border-color:rgba(83,139,194,.2);color:#6f8aa4}
+.back{color:#587795}.back:hover{color:#6e67d5}
+.meta-pill,.info-card,.tool{border-color:rgba(99,155,201,.22);background:rgba(255,255,255,.7);color:#547391}
+.detail p,.detail li{color:#5d7694}.detail h2,.detail h3{color:#24496f}
+.tool code{color:#6e64c8}.detail.memory .tool code{color:#299c92}.detail.autonomy .tool code{color:#c47a35}
+.note{border-left-color:#45bcb2;background:rgba(69,188,178,.09)}
+.action{border-color:rgba(91,145,190,.25);background:#fff;color:#31577d}.action.primary{background:linear-gradient(120deg,#8278e8,#60becb);border:0;color:white}
+.mini-node{border-color:rgba(91,145,190,.25);color:#5b7792;background:rgba(255,255,255,.7)}
+.detail-foot{border-color:rgba(91,145,190,.2);color:#7690a8}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero{padding-top:38px}.hero-grid{gap:20px}.map-panel{min-height:290px}.map-stage{height:230px}.core{width:90px;height:90px}}
+
 </style>
 </head>
 <body>
@@ -203,7 +252,26 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
             <line x1="200" y1="130" x2="80" y2="220"/>
           </svg>
           <div class="core-orbit" aria-hidden="true"></div><div class="orbit-line" aria-hidden="true"></div><div class="orbit-line two" aria-hidden="true"></div>
-          <div class="core" title="同一个大肥鱼">🐳</div>
+          <div class="core" title="同一个大肥鱼">
+<svg viewBox="0 0 160 160" role="img" aria-label="蓝色鲸鱼娘吉祥物">
+<defs><linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fe8ff"/><stop offset="1" stop-color="#4778e9"/></linearGradient><linearGradient id="dress" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bfeaff"/></linearGradient></defs>
+<path d="M27 111 C8 105 9 83 27 80 C39 77 43 91 55 91 C68 91 68 74 82 77 C96 81 91 101 111 103 C129 105 135 92 147 97 C157 102 151 120 137 124 C118 130 103 119 91 130 C77 142 48 139 27 111Z" fill="url(#hair)" stroke="#4778c9" stroke-width="3"/>
+<path d="M29 48 Q23 18 51 19 Q76 2 100 19 Q135 20 133 57 Q139 91 111 112 Q79 132 46 109 Q19 91 29 48Z" fill="url(#hair)" stroke="#4778c9" stroke-width="3"/>
+<path d="M29 56 Q9 49 9 66 Q15 84 34 79 M128 54 Q151 44 151 65 Q145 84 127 78" fill="#9ceaff" stroke="#4778c9" stroke-width="3"/>
+<path d="M39 57 Q54 37 79 42 Q101 30 123 53 Q116 70 101 71 Q80 58 61 75 Q46 76 39 57Z" fill="#3d6fd1"/>
+<ellipse cx="80" cy="76" rx="39" ry="37" fill="#ffe8e8"/>
+<ellipse cx="65" cy="76" rx="4.5" ry="7" fill="#214b91"/><ellipse cx="96" cy="76" rx="4.5" ry="7" fill="#214b91"/>
+<circle cx="66" cy="73" r="1.7" fill="white"/><circle cx="97" cy="73" r="1.7" fill="white"/>
+<path d="M73 91 Q81 99 90 90" fill="none" stroke="#d66d89" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="52" cy="88" rx="7" ry="3" fill="#ffb4c6" opacity=".8"/><ellipse cx="107" cy="88" rx="7" ry="3" fill="#ffb4c6" opacity=".8"/>
+<path d="M48 113 Q80 102 112 113 L124 146 Q81 158 36 146Z" fill="url(#dress)" stroke="#4778c9" stroke-width="3"/>
+<path d="M63 111 L80 126 L97 111 L91 139 L69 139Z" fill="#fff" stroke="#79bde9" stroke-width="2"/>
+<path d="M80 124 C68 115 64 131 80 138 C96 131 92 115 80 124Z" fill="#4d84e8"/>
+<path d="M47 34 Q35 18 48 13 Q62 13 62 30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<path d="M108 25 Q119 12 127 22 Q130 32 115 35 Q130 40 123 48 Q112 52 108 37 Q99 48 92 39 Q89 28 108 25Z" fill="#fff" stroke="#5e8de4" stroke-width="2"/>
+<path d="M132 126 Q148 116 150 132 Q149 146 133 142" fill="#5d9be8" stroke="#4778c9" stroke-width="2"/>
+<circle cx="18" cy="27" r="5" fill="#fff" opacity=".9"/><circle cx="143" cy="19" r="4" fill="#fff" opacity=".9"/>
+</svg></div>
           <button type="button" class="node persona n1" onclick="openProject('persona')" aria-label="人格">人格 · 唯一<span class="node-sub">同一个自我</span></button>
           <button type="button" class="node memory n2" onclick="openProject('memory')" aria-label="记忆">记忆 · 连续<span class="node-sub">跨房间记得住</span></button>
           <button type="button" class="node autonomy n3" onclick="openProject('autonomy')" aria-label="生活">生活 · 行动<span class="node-sub">工具与渠道</span></button>
@@ -257,21 +325,21 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
   <section class="grid">
     <a class="card persona" href="#persona" onclick="openProject('persona');return false">
       <div class="card-top"><span class="icon">◉</span><span class="number">01 / IDENTITY</span></div>
-      <h3>dsh-persona-core</h3>
+      <div class="card-art"><svg viewBox="0 0 120 84" role="img" aria-label="人格：独特的自我"><circle cx="60" cy="42" r="34" fill="#e8ddff"/><path d="M29 38 Q21 8 53 10 Q84 1 91 33 Q99 65 65 74 Q34 73 29 38Z" fill="#6b8fe8"/><ellipse cx="60" cy="44" rx="23" ry="21" fill="#ffe8e8"/><circle cx="52" cy="43" r="3" fill="#254b8b"/><circle cx="68" cy="43" r="3" fill="#254b8b"/><path d="M55 53 Q60 58 66 52" stroke="#d36d8a" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M28 36 Q13 30 17 45 Q24 54 34 47 M87 34 Q104 28 102 44 Q97 54 86 47" fill="#a6e7ff" stroke="#4e7fd2" stroke-width="2"/><path d="M51 18 Q62 7 72 19" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div><h3>dsh-persona-core</h3>
       <p class="tagline">保证每条鱼的唯一性：换房间不换人。</p>
       <p class="desc">以稳定 self_id 定义唯一人格，并按工作区决定注入范围。home 是独立核心工作区；其他获准房间共享同一身份与人格，不因会话或渠道变化而分裂成不同的鱼。</p>
       <div class="card-bottom"><span class="tag">人格 · 身份 · 情绪</span><span class="more">看看它如何工作 →</span></div>
     </a>
     <a class="card memory" href="#memory" onclick="openProject('memory');return false">
       <div class="card-top"><span class="icon">⌘</span><span class="number">02 / MEMORY</span></div>
-      <h3>dsh-memory-core</h3>
+      <div class="card-art"><svg viewBox="0 0 120 84" role="img" aria-label="记忆：珍藏经历"><circle cx="60" cy="42" r="34" fill="#d9f8f3"/><path d="M28 27 Q45 20 60 31 Q75 20 92 27 L92 63 Q75 57 60 68 Q45 57 28 63Z" fill="#fff" stroke="#35b7aa" stroke-width="3"/><path d="M60 31 L60 68" stroke="#35b7aa" stroke-width="2"/><path d="M38 36 Q48 34 54 40 M38 44 Q48 42 54 48 M68 40 Q77 34 83 36 M68 48 Q77 42 83 44" stroke="#70c9c1" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="35" cy="17" r="4" fill="#ffd66f"/><path d="M91 12 L94 20 L102 22 L94 25 L91 33 L88 25 L80 22 L88 20Z" fill="#ffd66f"/></svg></div><h3>dsh-memory-core</h3>
       <p class="tagline">保证每条鱼的记忆连续性。</p>
       <p class="desc">保存事实、偏好、关系、经历与原话，并提供检索和溯源。记忆不是另一套人格，而是让每条鱼都能延续自己的过去、理解现在。</p>
       <div class="card-bottom"><span class="tag">长期记忆 · 检索 · 溯源</span><span class="more">看看它如何工作 →</span></div>
     </a>
     <a class="card autonomy" href="#autonomy" onclick="openProject('autonomy');return false">
       <div class="card-top"><span class="icon">⌂</span><span class="number">03 / AUTONOMY</span></div>
-      <h3>dsh-autonomy</h3>
+      <div class="card-art"><svg viewBox="0 0 120 84" role="img" aria-label="生活：探索與行動"><circle cx="60" cy="42" r="34" fill="#fff0dc"/><path d="M61 15 Q80 31 68 55 L53 67 Q46 48 52 32Z" fill="#ffae62" stroke="#d98640" stroke-width="2"/><path d="M52 39 L36 45 L44 56 L54 51 M68 45 L83 51 L77 62 L66 55" fill="#ffcf8a" stroke="#d98640" stroke-width="2"/><circle cx="61" cy="37" r="7" fill="#fff" stroke="#d98640" stroke-width="2"/><path d="M55 66 L49 76 L61 70 L70 77 L68 61" fill="#ff8c63"/><path d="M28 18 L31 26 L39 29 L31 32 L28 40 L25 32 L17 29 L25 26Z" fill="#ffbd68"/><circle cx="91" cy="20" r="4" fill="#ffd66f"/></svg></div><h3>dsh-autonomy</h3>
       <p class="tagline">为每条大肥鱼提供行动能力与生活通道。</p>
       <p class="desc">管理 home、唤醒、行动计划、执行守卫与结果；通过服务接口接入 QQ、抖音、邮件等工具。生活层提供行动能力，但不定义她是谁、也不替人格决定想要什么。</p>
       <div class="card-bottom"><span class="tag">生活状态 · 目标 · 行动</span><span class="more">看看它如何工作 →</span></div>
