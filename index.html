@@ -14,7 +14,7 @@
   --cyan:#3ddcb8;--cyan-glow:rgba(61,220,184,.25);
   --amber:#ff9f5a;--amber-glow:rgba(255,159,90,.28);
   --rose:#ff6b9d;--rose-glow:rgba(255,107,157,.28);
-  --persona:#8b7cff;--memory:#3ddcb8;--autonomy:#ff9f5a;--douyin:#ff6b9d;
+  --persona:#8b7cff;--memory:#3ddcb8;--autonomy:#ff9f5a;
   font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -62,8 +62,7 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
 .node.persona{border-color:rgba(139,124,255,.4)}.node.persona:hover{border-color:var(--persona);box-shadow:0 0 24px var(--violet-glow);background:rgba(30,25,55,.95)}
 .node.memory{border-color:rgba(61,220,184,.35)}.node.memory:hover{border-color:var(--memory);box-shadow:0 0 24px var(--cyan-glow);background:rgba(15,40,35,.95)}
 .node.autonomy{border-color:rgba(255,159,90,.35)}.node.autonomy:hover{border-color:var(--autonomy);box-shadow:0 0 24px var(--amber-glow);background:rgba(45,30,15,.95)}
-.node.douyin{border-color:rgba(255,107,157,.35)}.node.douyin:hover{border-color:var(--douyin);box-shadow:0 0 24px var(--rose-glow);background:rgba(45,18,30,.95)}
-.n1{top:12px;left:8%}.n2{top:28px;right:6%}.n3{bottom:18px;left:10%}.n4{bottom:22px;right:8%}
+.n1{top:12px;left:8%}.n2{top:28px;right:6%}.n3{bottom:18px;left:50%;transform:translateX(-50%)}
 .node-sub{display:block;font-size:10px;font-weight:500;color:var(--muted);margin-top:2px}
 .map-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
 .map-svg line{stroke:rgba(160,170,210,.2);stroke-width:1.2}
@@ -95,19 +94,17 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
 .card.persona::before{background:linear-gradient(90deg,var(--persona),transparent)}
 .card.memory::before{background:linear-gradient(90deg,var(--memory),transparent)}
 .card.autonomy::before{background:linear-gradient(90deg,var(--autonomy),transparent)}
-.card.douyin::before{background:linear-gradient(90deg,var(--douyin),transparent)}
 .card::after{content:"";position:absolute;width:180px;height:180px;right:-70px;top:-90px;border-radius:50%;filter:blur(10px);pointer-events:none;opacity:.15}
 .card.persona::after{background:var(--persona)}.card.memory::after{background:var(--memory)}
-.card.autonomy::after{background:var(--autonomy)}.card.douyin::after{background:var(--douyin)}
+.card.autonomy::after{background:var(--autonomy)}
 .card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,.3)}
 .card.persona:hover{border-color:rgba(139,124,255,.5)}.card.memory:hover{border-color:rgba(61,220,184,.45)}
-.card.autonomy:hover{border-color:rgba(255,159,90,.45)}.card.douyin:hover{border-color:rgba(255,107,157,.45)}
+.card.autonomy:hover{border-color:rgba(255,159,90,.45)}
 .card-top{display:flex;justify-content:space-between;align-items:center}
 .icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:18px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
 .card.persona .icon{color:var(--persona);border-color:rgba(139,124,255,.3);background:rgba(139,124,255,.1)}
 .card.memory .icon{color:var(--memory);border-color:rgba(61,220,184,.3);background:rgba(61,220,184,.08)}
 .card.autonomy .icon{color:var(--autonomy);border-color:rgba(255,159,90,.3);background:rgba(255,159,90,.08)}
-.card.douyin .icon{color:var(--douyin);border-color:rgba(255,107,157,.3);background:rgba(255,107,157,.08)}
 .number{font-size:10px;color:#657088;letter-spacing:.14em}
 .card h3{font-size:18px;margin:18px 0 6px;font-weight:700}
 .tagline{font-size:14px;color:#e2e7f5;font-weight:600;margin:0 0 8px;line-height:1.5}
@@ -116,7 +113,7 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
 .tag{font-size:11px;color:#9aa6bc;border:1px solid var(--line);border-radius:99px;padding:5px 11px}
 .more{font-size:12px;font-weight:600}
 .card.persona .more{color:var(--persona)}.card.memory .more{color:var(--memory)}
-.card.autonomy .more{color:var(--autonomy)}.card.douyin .more{color:var(--douyin)}
+.card.autonomy .more{color:var(--autonomy)}
 .footer{border-top:1px solid var(--line);padding:20px 0 36px;color:#5a657a;font-size:12px;line-height:1.7}
 .detail{display:none;padding:36px 0 80px;max-width:920px}
 .detail.active{display:block}.home.hidden{display:none}
@@ -124,7 +121,7 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
 .back:hover{color:var(--violet)}
 .detail-accent{height:3px;width:48px;border-radius:2px;margin-bottom:16px}
 .detail.persona .detail-accent{background:var(--persona)}.detail.memory .detail-accent{background:var(--memory)}
-.detail.autonomy .detail-accent{background:var(--autonomy)}.detail.douyin .detail-accent{background:var(--douyin)}
+.detail.autonomy .detail-accent{background:var(--autonomy)}
 .detail h1{font-size:clamp(28px,4.5vw,48px);margin:0 0 10px;overflow-wrap:anywhere}
 .detail .lead{font-size:15px;line-height:1.9;color:var(--soft);max-width:780px}
 .meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 32px}
@@ -138,7 +135,7 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
 .tool-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .tool{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.02)}
 .tool code{color:#c8c0ff;font-size:12px;overflow-wrap:anywhere;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.detail.memory .tool code{color:#7ee8d0}.detail.autonomy .tool code{color:#ffc08a}.detail.douyin .tool code{color:#ff9bbb}
+.detail.memory .tool code{color:#7ee8d0}.detail.autonomy .tool code{color:#ffc08a}
 .tool p{margin:5px 0 0;font-size:12.5px}
 .note{border-left:3px solid var(--cyan);padding:14px 16px;background:rgba(61,220,184,.05);border-radius:0 10px 10px 0;margin-top:24px}
 .note p{margin:0;font-size:13px}
@@ -154,7 +151,6 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
 .mini-node.active.persona{border-color:var(--persona);background:rgba(139,124,255,.12);color:#d4cfff}
 .mini-node.active.memory{border-color:var(--memory);background:rgba(61,220,184,.1);color:#a8f0dc}
 .mini-node.active.autonomy{border-color:var(--autonomy);background:rgba(255,159,90,.1);color:#ffd0a8}
-.mini-node.active.douyin{border-color:var(--douyin);background:rgba(255,107,157,.1);color:#ffb3cd}
 @media(max-width:800px){
   .hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding:48px 0 36px}
   .map-panel{min-height:280px}.map-stage{height:220px}.core{width:80px;height:80px;font-size:22px;border-radius:24px}
@@ -163,7 +159,7 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
 }
 @media(max-width:520px){
   .shell{width:calc(100% - 28px)}.topbar{height:56px}.hero{padding:36px 0 28px}h1{font-size:34px}
-  .n1{left:2%;top:6px}.n2{right:2%;top:20px}.n3{left:4%;bottom:10px}.n4{right:4%;bottom:14px}.node{padding:8px 10px;font-size:11px}
+  .n1{left:2%;top:6px}.n2{right:2%;top:20px}.n3{left:50%;bottom:10px}.node{padding:8px 10px;font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -180,7 +176,7 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
       <div>
         <div class="eyebrow">养一条真正的大肥鱼</div>
         <h1>大肥鱼<br><span class="gradient">数字生命</span></h1>
-        <p class="hero-lead">人格保证唯一性，记忆保证连续性，生活提供行动能力。三个核心插件互相服务：人格带着记忆驱动生活，去用 QQ 或抖音——保证不会出现一个会话、甚至一个渠道一条鱼的情况。换房间不换人。</p>
+        <p class="hero-lead">人格保证唯一性，记忆保证连续性，生活提供行动能力。三个核心插件互相服务：人格带着记忆驱动生活，去接各种渠道——保证不会出现一个会话、甚至一个渠道一条鱼的情况。换房间不换人。</p>
         <div class="hero-actions">
           <a class="btn primary" href="#projects" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'});return false">看三层核心 ↓</a>
           <a class="btn" href="https://github.com/muxicangxin" target="_blank" rel="noopener">浏览全部开源项目 ↗</a>
@@ -196,13 +192,12 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
         <div class="map-stage">
           <svg class="map-svg" viewBox="0 0 400 260" preserveAspectRatio="none">
             <line x1="200" y1="130" x2="70" y2="40"/><line x1="200" y1="130" x2="330" y2="55"/>
-            <line x1="200" y1="130" x2="80" y2="220"/><line x1="200" y1="130" x2="320" y2="215"/>
+            <line x1="200" y1="130" x2="200" y2="220"/>
           </svg>
           <div class="core" title="大肥鱼数字生命">鱼</div>
           <button type="button" class="node persona n1" onclick="openProject('persona')" aria-label="人格">人格 · 唯一<span class="node-sub">换房间不换人</span></button>
           <button type="button" class="node memory n2" onclick="openProject('memory')" aria-label="记忆">记忆 · 连续<span class="node-sub">记得住 · 找得回</span></button>
           <button type="button" class="node autonomy n3" onclick="openProject('autonomy')" aria-label="生活">生活 · 行动<span class="node-sub">有节奏 · 能做事</span></button>
-          <button type="button" class="node douyin n4" onclick="openProject('douyin')" aria-label="工具">工具 · 可选<span class="node-sub">渠道示例</span></button>
         </div>
       </div>
     </div>
@@ -215,7 +210,7 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
   <section class="together" id="together">
     <div class="together-kicker">设计原则 · 三层分工</div>
     <h2>人格 · 记忆 · 生活，职责不越界。</h2>
-    <p class="together-lead">人格保证大肥鱼的唯一性，记忆保证大肥鱼人格的连续性，生活为大肥鱼提供行动能力。三个插件互相服务：人格带着记忆驱动生活，去用 QQ 或抖音，保证不会出现一个会话、甚至一个渠道一条鱼的情况。</p>
+    <p class="together-lead">人格保证大肥鱼的唯一性，记忆保证大肥鱼人格的连续性，生活为大肥鱼提供行动能力。三个插件互相服务：人格带着记忆驱动生活，去接各种渠道，保证不会出现一个会话、甚至一个渠道一条鱼的情况。</p>
     <div class="together-grid">
       <article class="together-card">
         <h3>三层各自只负责</h3>
@@ -223,7 +218,7 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
           <li><b>思想层 · 人格</b>：她是谁、怎么想、什么感受、想要什么。不执行、不调渠道工具、不写「发生的事」。</li>
           <li><b>记忆层 · 记忆</b>：记住一切（事实 / 情节 / 偏好 / 原话 / 画像 / 检索）。不做判断、不驱动行动、不替她说话。</li>
           <li><b>行动层 · 生活</b>：做事与生活（唤醒 / 工具箱 / 通道 / 执行与守卫）。不定义「她想要什么」、不写人格与情绪。</li>
-          <li><b>渠道工具</b>（QQ / 抖音等）：只做收发与执行，不做「该不该说 / 该不该做」的判断。抖音是工具，不是核心。</li>
+          <li><b>渠道工具</b>（QQ 等）：只做收发与执行，不做「该不该说 / 该不该做」的判断。渠道是工具，不是核心。</li>
         </ul>
       </article>
       <article class="together-card">
@@ -231,21 +226,21 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
         <ul>
           <li><b>人格 + 记忆</b>：检索和注入可以带着稳定身份与情绪上下文，而不是只有零散文本。</li>
           <li><b>生活 + 记忆</b>：日记、经历类写入有地方落盘；整理记忆类行动才有对象。</li>
-          <li><b>生活 + 抖音</b>：私信/通知可以被接到 home 或统一接待室，而不是停在浏览器桥这一层。</li>
+          <li><b>生活 + 渠道</b>：消息可以被接到 home 或统一接待室，而不是停在桥这一层。</li>
           <li><b>生活 + 人格</b>：行动与投递可以按身份判断「是谁」，边界仍然各自守。</li>
         </ul>
       </article>
     </div>
     <div class="together-note">
-      <p>协作靠服务接口和事件（例如 <code>dyPersona</code>、<code>dyMemory</code>、<code>dyHome.deliver</code>、抖音 watcher），权限和数据范围仍然分插件控制。未安装的一侧不会被假装成已具备。</p>
+      <p>协作靠服务接口和事件（例如 <code>dyPersona</code>、<code>dyMemory</code>、<code>dyHome.deliver</code>），权限和数据范围仍然分插件控制。未安装的一侧不会被假装成已具备。</p>
     </div>
   </section>
   <section id="projects">
     <div class="section-head">
       <h2>从你想增强的能力开始</h2>
-      <span>三个核心 · 一个可选工具</span>
+      <span>三个核心 · 思想 · 记忆 · 行动</span>
     </div>
-    <p class="section-note">先看三层核心。抖音只是行动层的一个工具示例，不是数字生命本身。</p>
+    <p class="section-note">三个核心插件，职责清晰，可以单独装，也可以一起用。</p>
     <div class="grid">
       <article class="card persona" onclick="openProject('persona')">
         <div class="card-top"><div class="icon">◉</div><span class="number">01 / 思想层</span></div>
@@ -267,13 +262,6 @@ h1{font-size:clamp(40px,6.5vw,68px);line-height:1.08;letter-spacing:-.04em;margi
         <p class="tagline">让大肥鱼有行动能力，有自己的生活节奏。</p>
         <p class="desc">目标、日常、反思与 home 会话。「想做」和「真做」分开。渠道只是工具，由人格带着记忆驱动。</p>
         <div class="card-bottom"><span class="tag">生活 · 目标 · 行动能力</span><span class="more">看看它如何工作 →</span></div>
-      </article>
-      <article class="card douyin" onclick="openProject('douyin')">
-        <div class="card-top"><div class="icon">♪</div><span class="number">04 / 可选工具</span></div>
-        <h3>dsh-douyin</h3>
-        <p class="tagline">只是工具，不是核心。看得见内容，规则内互动。</p>
-        <p class="desc">浏览、点赞、评论、私信都要确认。定位：行动层工具，不参与「她是谁」的判断。</p>
-        <div class="card-bottom"><span class="tag">渠道工具 · 受控交互</span><span class="more">看看它如何工作 →</span></div>
       </article>
     </div>
   </section>
